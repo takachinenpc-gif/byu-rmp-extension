@@ -1,0 +1,223 @@
+/* BYU RateMyProfessors Extension Styles */
+
+.rmp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 8px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 11px;
+  vertical-align: middle;
+  position: relative;
+  cursor: default;
+  user-select: none;
+}
+
+.rmp-score {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 20px;
+  border-radius: 4px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 0 4px;
+  letter-spacing: 0.3px;
+}
+
+.rmp-meta {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+  color: #555;
+}
+
+.rmp-count {
+  font-size: 10px;
+  color: #777;
+}
+
+.rmp-again {
+  font-size: 10px;
+  color: #888;
+}
+
+.rmp-campus {
+  font-size: 9px;
+  color: #fff;
+  background: #7b5ea7;
+  border-radius: 3px;
+  padding: 1px 4px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  margin-top: 1px;
+}
+
+.rmp-tooltip-campus {
+  font-size: 10px;
+  color: #c9a8ff;
+  margin-bottom: 6px;
+  font-style: italic;
+}
+
+/* Loading state */
+.rmp-badge--loading {
+  color: #999;
+  font-style: italic;
+  font-size: 10px;
+}
+
+/* No data state */
+.rmp-badge--none {
+  background: rgba(0, 0, 0, 0.05);
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 2px 6px;
+  gap: 5px;
+  align-items: center;
+}
+
+.rmp-no-data-label {
+  font-size: 10px;
+  color: #999;
+  font-style: italic;
+}
+
+.rmp-no-data-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 10px;
+}
+
+.rmp-no-data-links a {
+  color: #0056b3;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.rmp-no-data-links a:hover {
+  text-decoration: underline;
+}
+
+.rmp-sep {
+  color: #ccc;
+}
+
+/* ── Tooltip ── */
+/* Positioned flush to bottom of badge with padding-bottom acting as the
+   "bridge" so moving the cursor from badge → tooltip doesn't drop hover. */
+.rmp-tooltip {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  padding-bottom: 10px;   /* bridge gap — keeps hover alive */
+  z-index: 99999;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  width: 250px;
+  pointer-events: none;
+}
+
+/* The visible card lives inside a child so padding-bottom doesn't affect it */
+.rmp-tooltip-inner {
+  background: #1a1a2e;
+  color: #eee;
+  border-radius: 10px;
+  padding: 14px 16px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
+  position: relative;
+}
+
+.rmp-badge:hover .rmp-tooltip {
+  display: block;
+  pointer-events: auto;
+}
+
+/* Arrow on the inner card */
+.rmp-tooltip-inner::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 16px;
+  border: 7px solid transparent;
+  border-top-color: #1a1a2e;
+}
+
+.rmp-tooltip-name {
+  font-weight: 700;
+  font-size: 13px;
+  color: #fff;
+  margin-bottom: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rmp-tooltip-dept {
+  color: #aaa;
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+.rmp-tooltip-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.rmp-tooltip-row:last-of-type {
+  border-bottom: none;
+}
+
+.rmp-tooltip-links {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.rmp-tooltip-link {
+  flex: 1;
+  display: block;
+  text-align: center;
+  padding: 5px 0;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+  transition: opacity 0.15s;
+}
+
+.rmp-tooltip-link:hover { opacity: 0.8; text-decoration: none; }
+
+.rmp-tooltip-link--rmp {
+  background: #2563eb;
+  color: #fff;
+}
+
+.rmp-tooltip-link--linkedin {
+  background: #0a66c2;
+  color: #fff;
+}
+
+.rmp-tooltip-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.rmp-tag {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 2px 8px;
+  font-size: 10px;
+  color: #ccc;
+  white-space: nowrap;
+}

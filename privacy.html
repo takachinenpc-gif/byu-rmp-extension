@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — BYU RateMyProfessors Extension</title>
+  <style>
+    body {
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 24px 60px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      color: #222;
+    }
+    h1 { font-size: 26px; color: #002e5d; margin-bottom: 4px; }
+    h2 { font-size: 17px; color: #002e5d; margin-top: 32px; }
+    p, li { color: #444; }
+    ul { padding-left: 20px; }
+    .updated { font-size: 13px; color: #888; margin-bottom: 32px; }
+    a { color: #0056b3; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: May 2026</p>
+
+  <p>
+    BYU RateMyProfessors ("the Extension") is a free Chrome extension that
+    displays professor ratings from RateMyProfessors.com inline on BYU's
+    MyMAP course registration pages. This policy explains what data the
+    Extension accesses, how it is used, and what is stored.
+  </p>
+
+  <h2>What the Extension Does</h2>
+  <p>
+    When you visit a BYU registration page, the Extension reads professor
+    names visible on the page and queries the RateMyProfessors GraphQL API
+    to retrieve ratings for those professors. Ratings are displayed inline
+    next to each professor's name.
+  </p>
+
+  <h2>Data We Access</h2>
+  <ul>
+    <li><strong>Professor names</strong> — read from the page you are viewing to search RateMyProfessors.</li>
+    <li><strong>Page URL/hash</strong> — used only to detect which BYU page you are on (e.g., section chooser vs. browse page). Never transmitted anywhere.</li>
+    <li><strong>Optimizer preferences</strong> — time preferences and captured course sections you enter into the Schedule Optimizer are stored locally in your browser only.</li>
+  </ul>
+
+  <h2>Data We Do NOT Collect</h2>
+  <ul>
+    <li>Your name, email, or any personal identity information</li>
+    <li>Your BYU login credentials or student ID</li>
+    <li>Which courses or sections you register for</li>
+    <li>Your browsing history outside of BYU registration pages</li>
+    <li>Any analytics or usage telemetry</li>
+  </ul>
+
+  <h2>Third-Party Services</h2>
+  <p>
+    The Extension sends professor name queries to
+    <a href="https://www.ratemyprofessors.com" target="_blank">RateMyProfessors.com</a>
+    via their public GraphQL API. Only the professor's name is sent — no
+    user-identifying information is included in these requests.
+    RateMyProfessors has its own
+    <a href="https://www.ratemyprofessors.com/legal" target="_blank">privacy policy</a>.
+  </p>
+
+  <h2>Local Storage</h2>
+  <p>
+    Rating results are cached in your browser's <code>localStorage</code>
+    for up to 24 hours to reduce repeated API calls. This data never leaves
+    your device. Optimizer settings (enabled/disabled state, captured
+    courses) are stored in <code>chrome.storage.local</code> — also only
+    on your device.
+  </p>
+  <p>
+    You can clear the rating cache at any time using the "Clear School
+    Cache" button in the extension popup.
+  </p>
+
+  <h2>Permissions Used</h2>
+  <ul>
+    <li><strong>storage</strong> — to save optimizer settings locally.</li>
+    <li><strong>tabs</strong> — to clear cached data across open BYU tabs when you click "Clear School Cache."</li>
+    <li><strong>scripting</strong> — to clear localStorage cache on active BYU tabs.</li>
+    <li><strong>Host permission (*.byu.edu)</strong> — to run the extension on BYU registration pages.</li>
+    <li><strong>Host permission (ratemyprofessors.com)</strong> — to fetch professor ratings from the background service worker.</li>
+  </ul>
+
+  <h2>Children's Privacy</h2>
+  <p>
+    This Extension is intended for use by BYU students and is not directed
+    at children under 13. We do not knowingly collect any data from children.
+  </p>
+
+  <h2>Changes to This Policy</h2>
+  <p>
+    If this policy changes, the updated version will be posted at this URL
+    and the "Last updated" date above will be revised. Continued use of the
+    Extension after changes constitutes acceptance of the new policy.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about this privacy policy can be directed to the developer
+    via the Chrome Web Store listing page.
+  </p>
+</body>
+</html>

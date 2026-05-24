@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "BYU RateMyProfessors",
+  "version": "1.0.0",
+  "description": "Shows RateMyProfessors ratings on BYU class registration pages",
+  "permissions": [
+    "storage",
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*.byu.edu/*",
+    "https://www.ratemyprofessors.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.byu.edu/*"
+      ],
+      "js": ["content.js", "optimizer.js"],
+      "css": ["styles.css", "optimizer.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "BYU RMP Ratings"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
